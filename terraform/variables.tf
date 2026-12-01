@@ -6,6 +6,7 @@
 variable "aws_region" {
   description = "AWS region for deploying resources"
   type        = string
+  default     = "eu-west-1"
 }
 
 variable "environment" {
@@ -98,3 +99,4 @@ variable "ecr_repository_name" {
   description = "Name of the ECR repository"
   type        = string
 }
+

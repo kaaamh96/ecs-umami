@@ -7,3 +7,9 @@ resource "aws_secretsmanager_secret" "umami_app_secret" {
 }
 
 # will put actual value on secrets manager after deployment
+
+resource "aws_secretsmanager_secret" "umami_database_url" {
+  name        = "umami/database-url"
+  description = "PostgreSQL connection string for Umami"
+}
+
