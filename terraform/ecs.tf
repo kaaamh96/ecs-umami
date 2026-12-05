@@ -88,8 +88,8 @@ resource "aws_ecs_service" "umami_service" {
     security_groups  = [aws_security_group.umami_ecs_sg.id]
     assign_public_ip = false
   }
- 
- #we want these things running before ECS service is running so ECS service will wait for them to be created first 
+
+  #we want these things running before ECS service is running so ECS service will wait for them to be created first 
   depends_on = [
     aws_lb_listener.umami_listener,
     aws_iam_role_policy_attachment.ecs_execution_policy,
