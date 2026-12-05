@@ -1,5 +1,5 @@
 resource "aws_cloudwatch_log_group" "umami_log_group" {
-  name = "/ecs/umami"
+  name              = "/ecs/umami"
   retention_in_days = 7
 
   tags = {

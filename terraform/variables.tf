@@ -100,3 +100,11 @@ variable "ecr_repository_name" {
   type        = string
 }
 
+
+#whether to deploy ecs or not ( to make sure it doesnt in first plan then we add our image and secretd then change to true once we do this )
+
+variable "deploy_ecs_service" {
+  description = "whether to deploy the ecs service"
+  type        = bool
+  default     = false
+}

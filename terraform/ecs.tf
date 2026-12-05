@@ -66,6 +66,8 @@ resource "aws_ecs_task_definition" "umami" {
 
 resource "aws_ecs_service" "umami_service" {
 
+  count = var.deploy_ecs_service ? 1 : 0
+
   name            = "umami-service"
   cluster         = aws_ecs_cluster.umami_cluster.id
   task_definition = aws_ecs_task_definition.umami.arn
