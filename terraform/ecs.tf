@@ -23,7 +23,7 @@ resource "aws_ecs_task_definition" "umami" {
 
   container_definitions = jsonencode([{
     name  = "umami"
-    image = "umami:latest"
+    image = "${aws_ecr_repository.umami_ecr.repository_url}:latest"
 
     essential = true
 

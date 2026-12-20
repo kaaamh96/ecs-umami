@@ -26,4 +26,5 @@ db_multi_az          = false
 ecr_repository_name = "umami"
 
 
-#
+#ECS
+deploy_ecs_service = false
