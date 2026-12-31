@@ -108,3 +108,12 @@ variable "deploy_ecs_service" {
   type        = bool
   default     = false
 }
+
+#domain route53
+
+variable "domain_name" {
+  description = "Root domain name"
+  type        = string
+  default     = "kamsolutions.co"
+}
+

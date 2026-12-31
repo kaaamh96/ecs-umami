@@ -28,3 +28,7 @@ ecr_repository_name = "umami"
 
 #ECS
 deploy_ecs_service = false
+
+
+#domain and route 53
+domain_name = "kamsolutions.co"
