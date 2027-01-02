@@ -6,6 +6,13 @@ resource "aws_security_group" "umami_alb_sg" {
   description = "security group for umami ALB"
 
   ingress {
+    from_port   = 400
+    to_port     = 400
+    protocol    = "tcp"
+    cidr_blocks = ["0.0.0.0/0"]
+  }
+
+  ingress {
     from_port   = 80
     to_port     = 80
     protocol    = "tcp"
